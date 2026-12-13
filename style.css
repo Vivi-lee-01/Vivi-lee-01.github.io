@@ -219,6 +219,44 @@ header {
   font-size: 0.95rem;
 }
 
+.article-content figure {
+  margin: 24px 0;
+}
+
+.article-content figure img {
+  width: 100%;
+  border-radius: 12px;
+  display: block;
+  border: 1px solid var(--border);
+}
+
+.article-content figcaption {
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 8px;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.photo-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+  .photo-grid { grid-template-columns: 1fr; }
+  .photo-grid img { height: 220px; }
+}
+
 footer {
   border-top: 1px solid var(--border);
   padding: 36px 0;
