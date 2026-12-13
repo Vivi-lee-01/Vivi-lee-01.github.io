@@ -258,8 +258,8 @@ header {
 }
 
 @media (max-width: 640px) {
-  .photo-grid { grid-template-columns: 1fr; }
-  .photo-grid img { height: 220px; }
+  .photo-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .photo-grid img { height: 155px; }
 }
 
 footer {
@@ -280,9 +280,9 @@ footer {
 
 @media (max-width: 640px) {
   .hero h1 { font-size: 1.75rem; }
-  .article-wrap { padding: 28px 20px; margin: 24px 16px 48px; }
+  .article-wrap { padding: 24px 16px; margin: 20px 12px 48px; }
   .article-content figure img,
-  .article-content video { max-height: 360px; }
+  .article-content video { max-height: 280px; }
 }
 
 /* Affiliate booking box */
