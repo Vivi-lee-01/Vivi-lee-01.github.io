@@ -3,9 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vivi's Dive &amp; Travel Log — 발리·코모도 다이빙 &amp; 여행 기록</title>
-  <meta name="description" content="인도네시아 발리, 코모도 리브어보드, 길리 트라왕안 등 바다와 숙소를 기록하는 다이빙 &amp; 여행 블로그입니다." />
-  <link rel="stylesheet" href="style.css?v=2" />
+  <title>Vivi's Dive &amp; Travel Log — 발리·길리T·코모도 다이빙 여행 후기</title>
+  <meta name="description" content="발리 짱구 마하 리조트, 길리T 인랜더 풀빌라, 코모도 리브어보드 모살라키까지 직접 다녀온 숙소·다이빙 후기를 실제 가격과 함께 정리한 다이버 여행 블로그입니다." />
+  <link rel="canonical" href="https://vivi-lee-01.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vivi's Dive &amp; Travel Log" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="Vivi's Dive &amp; Travel Log — 발리·길리T·코모도 다이빙 여행 후기" />
+  <meta property="og:description" content="발리 짱구 마하 리조트, 길리T 인랜더 풀빌라, 코모도 리브어보드 모살라키까지 직접 다녀온 숙소·다이빙 후기를 실제 가격과 함께 정리했습니다." />
+  <meta property="og:url" content="https://vivi-lee-01.github.io/" />
+  <meta property="og:image" content="https://vivi-lee-01.github.io/images/mosalaki-day2/pink-beach-water.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vivi's Dive &amp; Travel Log — 발리·길리T·코모도 다이빙 여행 후기" />
+  <meta name="twitter:description" content="발리 짱구 마하 리조트, 길리T 인랜더 풀빌라, 코모도 리브어보드 모살라키까지 직접 다녀온 숙소·다이빙 후기." />
+  <meta name="twitter:image" content="https://vivi-lee-01.github.io/images/mosalaki-day2/pink-beach-water.jpg" />
+  <link rel="stylesheet" href="style.css?v=3" />
   <!-- affiliate/partner verification tags -->
   <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjE2NTcw.js?t=616570'; document.head.appendChild(script); })(); </script>
 </head>
@@ -15,6 +27,9 @@
       <a href="index.html" class="logo">🌊 Vivi's Dive &amp; Travel</a>
       <nav class="nav-links">
         <a href="index.html">홈</a>
+        <a href="index.html#cat-bali">발리</a>
+        <a href="index.html#cat-gili">길리T</a>
+        <a href="index.html#cat-komodo">코모도</a>
         <a href="about.html">소개</a>
       </nav>
     </div>
@@ -24,100 +39,144 @@
     <section class="hero">
       <span class="hero-badge">SCUBA &amp; ISLAND TRAVEL</span>
       <h1>바다 위에서 보낸 시간, 다시 찾고 싶은 숙소들</h1>
-      <p>인도네시아 발리부터 코모도 리브어보드, 길리 트라왕안까지 직접 겪은 다이빙 포인트와 숙소·이동 팁을 기록합니다.</p>
+      <p>인도네시아 발리부터 코모도 리브어보드, 길리 트라왕안까지 직접 겪은 다이빙 포인트와 숙소·이동 팁을 실제 가격과 함께 기록합니다.</p>
     </section>
 
-    <h2 class="section-title">최신 여행 기록</h2>
-    <section class="grid">
-      <a href="posts/canggu-maha-resort.html" class="card">
+    <h2 class="section-title" id="posts">최신 여행 기록</h2>
+
+    <section class="cat-filter" aria-label="카테고리 필터">
+      <button type="button" class="cat-btn active" id="cat-all" data-cat="all">전체 <span>8</span></button>
+      <button type="button" class="cat-btn" id="cat-bali" data-cat="bali">발리 <span>2</span></button>
+      <button type="button" class="cat-btn" id="cat-gili" data-cat="gili">길리T <span>3</span></button>
+      <button type="button" class="cat-btn" id="cat-komodo" data-cat="komodo">코모도 <span>5</span></button>
+    </section>
+
+    <section class="grid" id="post-grid">
+      <a href="posts/canggu-maha-resort.html" class="card" data-cats="bali">
         <div class="card-cover">
           <img src="images/canggu-maha/pool-night.jpg" alt="발리 짱구 마하 리조트 밤 수영장" />
+          <div class="card-tags"><span class="card-tag tag-bali">발리</span></div>
         </div>
         <div class="card-body">
           <div class="card-meta">BALI CANGGU · ADULTS-ONLY HOTEL</div>
-          <h3 class="card-title">발리 짱구 마하 리조트(Maha Resort Bali) 솔직 후기 — 자쿠지룸 · 평일 전세 · 연어롤</h3>
-          <p class="card-desc">GPT 추천으로 간 신상 성인 전용 파티 호텔, 평일이라 나 혼자 전세 낸 2박. 어두운 조명·야외 자쿠지 솔직 평과 연어롤 맛집 이야기.</p>
-          <span class="card-date">2026-12-13</span>
+          <h3 class="card-title">발리 짱구 마하 리조트 자쿠지룸 2박 — 가격·야외 자쿠지·연어롤 솔직 후기</h3>
+          <p class="card-desc">GPT 추천으로 간 신상 성인 전용 파티 호텔, 평일이라 나 혼자 전세 낸 2박(₩172,101). 어두운 조명·야외 자쿠지 솔직 평과 연어롤 맛집 이야기.</p>
+          <div class="card-dates">
+            <span class="card-visit">방문 2026.09.08~09.10</span>
+            <span class="card-date">작성 2026-12-13</span>
+          </div>
         </div>
       </a>
 
-      <a href="posts/komodo-mosalaki-day3-diving.html" class="card">
+      <a href="posts/komodo-mosalaki-day3-diving.html" class="card" data-cats="komodo">
         <div class="card-cover">
           <img src="images/mosalaki-day3/mosalaki-ship.jpg" alt="모살라키 리브어보드와 켈로르 섬" />
+          <div class="card-tags"><span class="card-tag tag-komodo">코모도</span></div>
         </div>
         <div class="card-body">
           <div class="card-meta">KOMODO DAY 3 &amp; SCUBA DIVING</div>
-          <h3 class="card-title">모살라키 Day 3 &amp; 오션 보야저 스쿠버다이빙 — 켈로르 섬 · 만타 · 갑오징어</h3>
+          <h3 class="card-title">코모도 스쿠버다이빙 3일차 — 켈로르 섬·만타 클리닝 스테이션·갑오징어</h3>
           <p class="card-desc">화이트팁 상어를 만난 켈로르 섬으로 마친 2박 3일, 그리고 오션 보야저호에서 만난 머리 위 만타와 인생 최대 갑오징어까지.</p>
-          <span class="card-date">2026-12-13</span>
+          <div class="card-dates">
+            <span class="card-visit">방문 2026.09.06~09.08</span>
+            <span class="card-date">작성 2026-12-13</span>
+          </div>
         </div>
       </a>
 
-      <a href="posts/komodo-mosalaki-day2.html" class="card">
+      <a href="posts/komodo-mosalaki-day2.html" class="card" data-cats="komodo">
         <div class="card-cover">
           <img src="images/mosalaki-day2/padar-golden.jpg" alt="파다르 섬 3개의 만 일출" />
+          <div class="card-tags"><span class="card-tag tag-komodo">코모도</span></div>
         </div>
         <div class="card-body">
           <div class="card-meta">KOMODO LIVEABOARD · MOSALAKI DAY 2</div>
-          <h3 class="card-title">코모도 모살라키 리브어보드 Day 2 — 파다르 일출 · 드래곤 · 핑크비치</h3>
+          <h3 class="card-title">코모도 리브어보드 2일차 — 파다르 일출·코모도 드래곤·핑크비치·드론샷</h3>
           <p class="card-desc">새벽 5시 파다르 3개의 만 일출과 ROKA 티 아저씨, 핑크비치 솔직 후기, 무료 DSLR·드론샷 꿀팁과 칠리크랩 만찬까지.</p>
-          <span class="card-date">2026-12-13</span>
+          <div class="card-dates">
+            <span class="card-visit">방문 2026.09.05</span>
+            <span class="card-date">작성 2026-12-13</span>
+          </div>
         </div>
       </a>
 
-      <a href="posts/komodo-mosalaki-day1.html" class="card">
+      <a href="posts/komodo-mosalaki-day1.html" class="card" data-cats="komodo">
         <div class="card-cover">
           <img src="images/mosalaki-day1/sunset-bow.jpg" alt="모살라키 리브어보드 노을" />
+          <div class="card-tags"><span class="card-tag tag-komodo">코모도</span></div>
         </div>
         <div class="card-body">
           <div class="card-meta">KOMODO LIVEABOARD · MOSALAKI DAY 1</div>
-          <h3 class="card-title">코모도 모살라키 리브어보드 Day 1 — 승선 · 타카 마카사르 · 만타 · 은하수</h3>
+          <h3 class="card-title">코모도 리브어보드 모살라키 1일차 — 타카 마카사르·만타 포인트·은하수</h3>
           <p class="card-desc">4인실 벙커룸 독점, 스타링크 터지는 모살라키호. 타카 마카사르 샌드바와 만타 5~6마리 조우, 노을과 밤하늘 은하수까지.</p>
-          <span class="card-date">2026-12-13</span>
+          <div class="card-dates">
+            <span class="card-visit">방문 2026.09.04</span>
+            <span class="card-date">작성 2026-12-13</span>
+          </div>
         </div>
       </a>
 
-      <a href="posts/gili-to-labuan-bajo.html" class="card">
+      <a href="posts/gili-to-labuan-bajo.html" class="card" data-cats="gili komodo">
         <div class="card-cover">
           <img src="images/labuan-bajo/harbor-sunset-1.jpg" alt="라부안바조 항구 노을" />
+          <div class="card-tags"><span class="card-tag tag-gili">길리T</span><span class="card-tag tag-komodo">코모도</span></div>
         </div>
         <div class="card-body">
           <div class="card-meta">LABUAN BAJO · TRANSIT &amp; STAY</div>
-          <h3 class="card-title">길리 T에서 라부안바조까지 — 국내선 이동 &amp; 하버 코모도 호텔·시에스타</h3>
+          <h3 class="card-title">길리T→라부안바조 이동 &amp; 하버 코모도 호텔 1박 가성비 후기</h3>
           <p class="card-desc">꽃 향기 가득한 발리 국내선에서 코모도의 관문 라부안바조까지. 오토바이 택시, 시내 1박 가성비 숙소와 언덕 위 시에스타 뷰.</p>
-          <span class="card-date">2026-12-13</span>
+          <div class="card-dates">
+            <span class="card-visit">방문 2026.09.03~09.04</span>
+            <span class="card-date">작성 2026-12-13</span>
+          </div>
         </div>
       </a>
 
-      <a href="posts/gili-inlander-villa.html" class="card">
+      <a href="posts/gili-inlander-villa.html" class="card" data-cats="gili">
         <div class="card-cover">
           <img src="images/inlander/pool-night.jpg" alt="길리 트라왕안 인랜더 빌라" />
+          <div class="card-tags"><span class="card-tag tag-gili">길리T</span></div>
         </div>
         <div class="card-body">
           <div class="card-meta">GILI TRAWANGAN · VILLA REVIEW</div>
-          <h3 class="card-title">길리 T 인랜더 빌라 솔직 후기 — 혼자 풀빌라, 그리고 초록색 수영장 에피소드</h3>
+          <h3 class="card-title">길리T 풀빌라 인랜더 빌라 4박 후기 — 가격·조식·전기 스쿠터·초록 수영장</h3>
           <p class="card-desc">부킹닷컴 막차 예약으로 만난 화이트 톤 풀빌라. 초록 물 해프닝과 무료 전기 스쿠터 보상, 따끈한 크로와상 조식까지.</p>
-          <span class="card-date">2026-12-13</span>
+          <div class="card-dates">
+            <span class="card-visit">방문 2026.08.30~09.03</span>
+            <span class="card-date">작성 2026-12-13</span>
+          </div>
         </div>
       </a>
 
-      <a href="posts/komodo-liveaboard.html" class="card">
-        <div class="card-cover">🤿</div>
+      <a href="posts/komodo-liveaboard.html" class="card" data-cats="komodo">
+        <div class="card-cover">
+          🤿
+          <div class="card-tags"><span class="card-tag tag-komodo">코모도</span><span class="card-tag tag-guide">가이드</span></div>
+        </div>
         <div class="card-body">
-          <div class="card-meta">KOMODO · LIVEABOARD</div>
-          <h3 class="card-title">12월 코모도 리브어보드, 가성비 배부터 시즌 포인트까지 실전 정리</h3>
+          <div class="card-meta">KOMODO · LIVEABOARD GUIDE</div>
+          <h3 class="card-title">코모도 리브어보드 2박3일 가격·코스·12월 시즌 총정리</h3>
           <p class="card-desc">발리에서 1시간 15분이면 닿는 라부안바조. 2~4박 단기 저가 리브어보드 선택 기준과 현장 추가 비용 체크리스트.</p>
-          <span class="card-date">2026-12-13</span>
+          <div class="card-dates">
+            <span class="card-visit">여행 가이드 · 2026.12 업데이트</span>
+            <span class="card-date">작성 2026-12-13</span>
+          </div>
         </div>
       </a>
 
-      <a href="posts/bali-gili-guide.html" class="card">
-        <div class="card-cover" style="background: linear-gradient(135deg, #06b6d4 0%, #0f766e 100%);">🏝️</div>
+      <a href="posts/bali-gili-guide.html" class="card" data-cats="bali gili">
+        <div class="card-cover" style="background: linear-gradient(135deg, #06b6d4 0%, #0f766e 100%);">
+          🏝️
+          <div class="card-tags"><span class="card-tag tag-bali">발리</span><span class="card-tag tag-gili">길리T</span><span class="card-tag tag-guide">가이드</span></div>
+        </div>
         <div class="card-body">
-          <div class="card-meta">BALI &amp; GILI T · STAY</div>
-          <h3 class="card-title">발리·길리 트라왕안 다이빙 여행자를 위한 숙소 선택 기준</h3>
-          <p class="card-desc">다이빙 샵 접근성과 조용한 휴식을 동시에 챙기는 길리 숙소 고르는 법과 동선 팁.</p>
-          <span class="card-date">2026-12-10</span>
+          <div class="card-meta">BALI &amp; GILI T · STAY GUIDE</div>
+          <h3 class="card-title">발리·길리T 다이빙 여행 숙소 고르는 법 — 위치·가격·동선 가이드</h3>
+          <p class="card-desc">다이빙 샵 접근성과 조용한 휴식을 동시에 챙기는 길리 숙소 고르는 법과 발리↔길리 동선 팁.</p>
+          <div class="card-dates">
+            <span class="card-visit">여행 가이드 · 2026.12 업데이트</span>
+            <span class="card-date">작성 2026-12-10</span>
+          </div>
         </div>
       </a>
     </section>
@@ -132,5 +191,43 @@
       <p>© 2026 Vivi's Dive &amp; Travel Log. All rights reserved.</p>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var buttons = Array.prototype.slice.call(document.querySelectorAll('.cat-btn'));
+      var cards = Array.prototype.slice.call(document.querySelectorAll('#post-grid .card'));
+
+      function apply(cat) {
+        var known = false;
+        buttons.forEach(function (b) {
+          var on = b.getAttribute('data-cat') === cat;
+          if (on) known = true;
+          b.classList.toggle('active', on);
+        });
+        if (!known) cat = 'all';
+        cards.forEach(function (card) {
+          var cats = (card.getAttribute('data-cats') || '').split(/\s+/);
+          var show = cat === 'all' || cats.indexOf(cat) > -1;
+          card.style.display = show ? '' : 'none';
+        });
+      }
+
+      function fromHash() {
+        var m = /^#cat-(all|bali|gili|komodo)$/.exec(location.hash);
+        apply(m ? m[1] : 'all');
+      }
+
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var cat = b.getAttribute('data-cat');
+          if (history.replaceState) history.replaceState(null, '', '#cat-' + cat);
+          apply(cat);
+        });
+      });
+
+      window.addEventListener('hashchange', fromHash);
+      fromHash();
+    })();
+  </script>
 </body>
 </html>
