@@ -277,3 +277,64 @@ footer {
   .hero h1 { font-size: 1.75rem; }
   .article-wrap { padding: 28px 20px; margin: 24px 16px 48px; }
 }
+
+/* Affiliate booking box */
+.aff-box {
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px 20px 16px;
+  margin: 32px 0 8px;
+}
+.aff-box-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: -0.01em;
+}
+.aff-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.aff-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 13px 15px;
+  font-weight: 600;
+  font-size: 0.93rem;
+  line-height: 1.45;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+.aff-list a:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-1px);
+}
+.aff-list a em {
+  display: block;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.aff-list a b {
+  flex: 0 0 auto;
+  color: var(--accent);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+.aff-note {
+  font-size: 0.76rem;
+  color: #a8a29e;
+  margin: 14px 0 0;
+  line-height: 1.55;
+}
