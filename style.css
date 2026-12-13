@@ -223,8 +223,13 @@ header {
   margin: 24px 0;
 }
 
-.article-content figure img {
-  width: 100%;
+.article-content figure img,
+.article-content video {
+  max-width: 100%;
+  max-height: 520px;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
   border-radius: 12px;
   display: block;
   border: 1px solid var(--border);
@@ -276,6 +281,8 @@ footer {
 @media (max-width: 640px) {
   .hero h1 { font-size: 1.75rem; }
   .article-wrap { padding: 28px 20px; margin: 24px 16px 48px; }
+  .article-content figure img,
+  .article-content video { max-height: 360px; }
 }
 
 /* Affiliate booking box */
