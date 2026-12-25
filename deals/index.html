@@ -1,0 +1,1237 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>트래픽커 TRAPICKER — 오늘의 땡처리 항공권·호텔·액티비티</title>
+<meta name="description" content="오늘 기준 진짜 땡처리만 모았습니다. 인천→홍콩 왕복 199,000원, 하노이 3박 4일 249,000원, 다낭 3박 4일 279,000원. 항공권·호텔·액티비티 특가 26건을 매일 아침 08:30 업데이트해요.">
+<meta name="theme-color" content="#F5F6F8">
+<link rel="canonical" href="https://vivi-lee-01.github.io/deals/">
+<meta property="og:site_name" content="트래픽커 TRAPICKER">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vivi-lee-01.github.io/deals/">
+<meta property="og:title" content="트래픽커 TRAPICKER — 오늘의 땡처리 항공권·호텔·액티비티">
+<meta property="og:description" content="12.25 기준 인천→홍콩 왕복 199,000원! 매일 아침 08:30 갱신되는 진짜 땡처리 특가 26건을 한눈에.">
+<meta property="og:image" content="https://vivi-lee-01.github.io/deals/spot-hkg.png">
+<meta property="og:image:width" content="1344">
+<meta property="og:image:height" content="756">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="트래픽커 TRAPICKER — 오늘의 땡처리 항공권·호텔·액티비티">
+<meta name="twitter:description" content="12.25 기준 인천→홍콩 왕복 199,000원! 매일 아침 08:30 갱신되는 진짜 땡처리 특가 26건을 한눈에.">
+<meta name="twitter:image" content="https://vivi-lee-01.github.io/deals/spot-hkg.png">
+<style>
+  :root {
+    --ground: #F5F6F8;
+    --card: #FFFFFF;
+    --fill: #F1F3F6;
+    --line: #E8EBEF;
+    --text: #111827;
+    --quiet: #6B7280;
+    --faint: #9CA3AF;
+    --rose: #F43F5E;
+    --rose-soft: rgb(244 63 94 / .10);
+    --blue: #2563EB;
+    --blue-soft: rgb(37 99 235 / .10);
+    --key: #111827;
+    --on-key: #FFFFFF;
+    --shadow: 0 2px 10px rgb(17 24 39 / .04);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #0E1014;
+      --card: #171A21;
+      --fill: #222631;
+      --line: #282D3A;
+      --text: #F9FAFB;
+      --quiet: #9CA3AF;
+      --faint: #6B7280;
+      --rose: #FB7185;
+      --rose-soft: rgb(251 113 133 / .15);
+      --blue: #3B82F6;
+      --blue-soft: rgb(59 130 246 / .16);
+      --key: #F9FAFB;
+      --on-key: #111827;
+      --shadow: 0 2px 12px rgb(0 0 0 / .28);
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--text);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    font-variant-numeric: tabular-nums;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 12px 14px calc(36px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .is-hidden { display: none !important; }
+
+  /* 슬림 탑바 (마리트 스타일) */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 2px 2px 0;
+  }
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .brand {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    color: var(--text);
+    white-space: nowrap;
+  }
+  .brand-dot { color: var(--rose); }
+  .tagline {
+    margin: -6px 2px 0;
+    font-size: 12px;
+    color: var(--quiet);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .tagline strong {
+    color: var(--rose);
+    letter-spacing: 0.08em;
+    font-weight: 800;
+  }
+  .scope-seg {
+    display: inline-flex;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+  .scope-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    height: 32px;
+    padding: 0 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .scope-btn[aria-selected="true"] {
+    background: var(--key);
+    color: var(--on-key);
+  }
+  .saved-pill {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    height: 36px;
+    padding: 0 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .saved-pill[aria-pressed="true"] {
+    background: var(--rose);
+    border-color: var(--rose);
+    color: #FFFFFF;
+  }
+  .glyph { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+  /* 가로 스포트라이트 배너 (플레이윙즈·마리트 피드 상단) */
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 0 2px;
+  }
+  .section-title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .section-sub {
+    font-size: 12px;
+    color: var(--quiet);
+    font-weight: 500;
+  }
+  .spot-row {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin: 0 -14px;
+    padding: 0 14px;
+  }
+  .spot-row::-webkit-scrollbar { display: none; }
+  .spot-card {
+    flex: 0 0 248px;
+    border-radius: 18px;
+    padding: 15px 16px;
+    color: #FFFFFF;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 152px;
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+  }
+  .spot-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(10, 14, 23, 0.82) 0%, rgba(10, 14, 23, 0.36) 55%, rgba(10, 14, 23, 0.18) 100%);
+    z-index: 0;
+  }
+  .spot-card > * { position: relative; z-index: 1; }
+  .spot-card:active { transform: scale(.98); }
+  .spot-hkg { background-image: url("spot-hkg.png"); }
+  .spot-han { background-image: url("spot-han.png"); }
+  .spot-dad { background-image: url("spot-dad.png"); }
+  .spot-tag {
+    align-self: flex-start;
+    background: rgb(255 255 255 / .22);
+    backdrop-filter: blur(4px);
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .spot-name {
+    margin: 10px 0 2px;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .spot-meta {
+    font-size: 12px;
+    color: rgb(255 255 255 / .88);
+  }
+  .spot-price {
+    margin-top: 8px;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  /* 카테고리 칩 */
+  .cat-row {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .cat-row::-webkit-scrollbar { display: none; }
+  .cat-chip {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--quiet);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    height: 38px;
+    padding: 0 13px;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+  }
+  .cat-chip[aria-selected="true"] {
+    background: var(--key);
+    border-color: var(--key);
+    color: var(--on-key);
+  }
+  .cat-pic {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* 상품 리스트 카드 (마리트 리스트 + 썸네일 구조) */
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  @media (min-width: 700px) { .grid { grid-template-columns: 1fr 1fr; } }
+
+  .deal-card {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 13px;
+    box-shadow: var(--shadow);
+    display: flex;
+    gap: 13px;
+    align-items: stretch;
+    min-width: 0;
+  }
+  .thumb {
+    width: 88px;
+    min-height: 98px;
+    border-radius: 14px;
+    flex-shrink: 0;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 8px;
+    color: #FFFFFF;
+  }
+  .t-hkg { background: linear-gradient(155deg, #BE123C, #FB7185); }
+  .t-dad { background: linear-gradient(155deg, #0D9488, #2DD4BF); }
+  .t-cts { background: linear-gradient(155deg, #4338CA, #818CF8); }
+  .t-dps { background: linear-gradient(155deg, #D97706, #FBBF24); }
+  .t-tyo { background: linear-gradient(155deg, #7C3AED, #A78BFA); }
+  .t-cju { background: linear-gradient(155deg, #047857, #34D399); }
+  .t-hotel { background: linear-gradient(155deg, #1E3A8A, #3B82F6); }
+  .t-spa { background: linear-gradient(155deg, #0F766E, #5EEAD4); }
+  .t-han { background: linear-gradient(155deg, #B91C1C, #FB923C); }
+  .t-spn { background: linear-gradient(155deg, #0E7490, #67E8F9); }
+  .t-kix { background: linear-gradient(155deg, #6D28D9, #C4B5FD); }
+  .t-pqc { background: linear-gradient(155deg, #C2410C, #FDBA74); }
+  .t-beach { background: linear-gradient(155deg, #0E7490, #5EEAD4); }
+
+  .thumb-badge {
+    align-self: flex-start;
+    background: rgb(0 0 0 / .32);
+    padding: 2px 6px;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .thumb-badge.hot { background: #F43F5E; }
+  .thumb-code {
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+  }
+  .thumb-sub {
+    font-size: 10px;
+    opacity: .85;
+    font-weight: 600;
+  }
+
+  .deal-body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 4px;
+  }
+  .deal-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .deal-meta {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--quiet);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .bm-btn {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--faint);
+    width: 30px;
+    height: 30px;
+    margin: -4px -4px -4px 0;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .bm-btn[aria-pressed="true"] { color: var(--rose); }
+  .bm-btn[aria-pressed="true"] svg { fill: var(--rose); }
+
+  .deal-title {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+  .deal-spec {
+    font-size: 12px;
+    color: var(--quiet);
+    line-height: 1.35;
+  }
+  .deal-foot {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 4px;
+  }
+  .price-box {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+  }
+  .price-orig {
+    font-size: 11px;
+    color: var(--faint);
+    text-decoration: line-through;
+    line-height: 1;
+  }
+  .price-main {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .disc {
+    font-size: 15px;
+    font-weight: 800;
+    color: var(--rose);
+  }
+  .price-now {
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+  .book-btn {
+    height: 34px;
+    padding: 0 13px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 12.5px;
+    font-weight: 700;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .book-btn:active { transform: scale(.96); }
+
+  .empty {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 36px 20px;
+    text-align: center;
+    color: var(--quiet);
+    font-size: 14px;
+    grid-column: 1 / -1;
+  }
+  .aff-note {
+    text-align: center;
+    font-size: 11px;
+    color: var(--faint);
+    padding: 4px 8px 0;
+    line-height: 1.45;
+  }
+  .aff-note + .aff-note { padding-top: 0; }
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(22px + env(safe-area-inset-bottom));
+    transform: translateX(-50%) translateY(14px);
+    background: var(--key);
+    color: var(--on-key);
+    padding: 9px 15px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 150ms ease-out, transform 150ms ease-out;
+    z-index: 50;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="glyph-heart" viewBox="0 0 24 24">
+    <path d="M12 20.5s-7.2-4.6-9.2-9C1.3 8.1 3.3 4.5 6.8 4.5c2 0 3.7 1.1 5.2 2.8 1.5-1.7 3.2-2.8 5.2-2.8 3.5 0 5.5 3.6 4 7-2 4.4-9.2 9-9.2 9z" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="glyph-plane" viewBox="0 0 24 24">
+    <path d="M21 3L3.5 10.2l6.3 2.4L12 19l2.4-5.6L21 3z" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="glyph-bed" viewBox="0 0 24 24">
+    <path d="M3 18v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5M3 18v2M21 18v2M3 14h18M7 11V8.5A1.5 1.5 0 0 1 8.5 7h3A1.5 1.5 0 0 1 13 8.5V11"/>
+  </symbol>
+  <symbol id="glyph-ticket" viewBox="0 0 24 24">
+    <path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1.5a2.5 2.5 0 0 0 0 5V16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1.5a2.5 2.5 0 0 0 0-5V8zM15 6v12"/>
+  </symbol>
+</svg>
+
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand-row">
+      <div class="brand">트래픽커<span class="brand-dot">.</span></div>
+      <div class="scope-seg" role="tablist" aria-label="지역 구분">
+        <button type="button" class="scope-btn" data-scope="overseas" aria-selected="true">해외</button>
+        <button type="button" class="scope-btn" data-scope="domestic" aria-selected="false">국내</button>
+      </div>
+    </div>
+    <button type="button" class="saved-pill" id="saved-only-btn" aria-pressed="false">
+      <svg class="glyph" aria-hidden="true"><use href="#glyph-heart"></use></svg>
+      <span>찜 <strong id="saved-count">0</strong></span>
+    </button>
+  </header>
+
+  <p class="tagline"><strong>TRAPICKER</strong> · 매일 아침 08:30, 진짜 땡처리만 모아 업데이트</p>
+
+  <section aria-label="오늘의 땡처리 TOP 3">
+    <div class="section-head" style="margin-bottom:8px;">
+      <h2 class="section-title">🔥 오늘의 땡처리 TOP 3</h2>
+      <span class="section-sub">12.25 실측 기준</span>
+    </div>
+    <div class="spot-row">
+      <a class="spot-card spot-hkg" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=hkg&ddate=2027-01-11&rdate=2027-01-11&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">
+        <span class="spot-tag">최저가 · 인천 직항</span>
+        <div>
+          <div class="spot-name">홍콩 왕복 19.9만</div>
+          <div class="spot-meta">1.11(월) 당일 · 제주항공</div>
+          <div class="spot-price">199,000원</div>
+        </div>
+      </a>
+      <a class="spot-card spot-han" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=han&ddate=2027-01-02&rdate=2027-01-05&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">
+        <span class="spot-tag">3박 4일 · 인천 직항</span>
+        <div>
+          <div class="spot-name">하노이 왕복 24.9만</div>
+          <div class="spot-meta">1.2(토)~1.5(화) · 파라타항공</div>
+          <div class="spot-price">249,000원</div>
+        </div>
+      </a>
+      <a class="spot-card spot-dad" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=dad&ddate=2027-01-04&rdate=2027-01-07&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">
+        <span class="spot-tag">3박 4일 · 인천 직항</span>
+        <div>
+          <div class="spot-name">다낭 왕복 27.9만</div>
+          <div class="spot-meta">1.4(월)~1.7(목) · 트리니티항공</div>
+          <div class="spot-price">279,000원</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <nav class="cat-row" role="tablist" aria-label="상품 종류">
+    <button type="button" class="cat-chip" data-cat="all" aria-selected="true">전체</button>
+    <button type="button" class="cat-chip" data-cat="flight" aria-selected="false">
+      <svg class="cat-pic" aria-hidden="true"><use href="#glyph-plane"></use></svg>항공권
+    </button>
+    <button type="button" class="cat-chip" data-cat="hotel" aria-selected="false">
+      <svg class="cat-pic" aria-hidden="true"><use href="#glyph-bed"></use></svg>숙소
+    </button>
+    <button type="button" class="cat-chip" data-cat="activity" aria-selected="false">
+      <svg class="cat-pic" aria-hidden="true"><use href="#glyph-ticket"></use></svg>액티비티
+    </button>
+  </nav>
+
+  <div class="section-head">
+    <h2 class="section-title" id="result-label">해외 · 전체 (15)</h2>
+    <span class="section-sub">트립닷컴·클룩 실시간 연동</span>
+  </div>
+
+  <main class="grid" id="deal-grid">
+    <article class="deal-card" data-id="ov-f1" data-scope="overseas" data-cat="flight">
+      <div class="thumb t-hkg">
+        <span class="thumb-badge hot">최저가</span>
+        <div><div class="thumb-code">HKG</div><div class="thumb-sub">인천→홍콩</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 제주항공</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-f1" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">홍콩 당일 땡처리 왕복</h3>
+        <div class="deal-spec">2027.01.11(월) · 당일 · 세금 포함 1인</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">199,000원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=hkg&ddate=2027-01-11&rdate=2027-01-11&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-f2" data-scope="overseas" data-cat="flight">
+      <div class="thumb t-spn">
+        <span class="thumb-badge">당일</span>
+        <div><div class="thumb-code">SPN</div><div class="thumb-sub">인천→사이판</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 제주항공</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-f2" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">사이판 당일 땡처리 왕복</h3>
+        <div class="deal-spec">2027.01.25(월) · 당일 · 세금 포함 1인</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">239,000원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=spn&ddate=2027-01-25&rdate=2027-01-25&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-f3" data-scope="overseas" data-cat="flight">
+      <div class="thumb t-han">
+        <span class="thumb-badge hot">3박 4일</span>
+        <div><div class="thumb-code">HAN</div><div class="thumb-sub">인천→하노이</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 파라타항공</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-f3" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">하노이 3박 4일 땡처리 왕복</h3>
+        <div class="deal-spec">2027.01.02(토)~01.05(화) · 세금 포함 1인</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">249,000원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=han&ddate=2027-01-02&rdate=2027-01-05&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-f4" data-scope="overseas" data-cat="flight">
+      <div class="thumb t-dad">
+        <span class="thumb-badge">3박 4일</span>
+        <div><div class="thumb-code">DAD</div><div class="thumb-sub">인천→다낭</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 트리니티항공</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-f4" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">다낭 3박 4일 땡처리 왕복</h3>
+        <div class="deal-spec">2027.01.04(월)~01.07(목) · 세금 포함 1인</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">279,000원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=dad&ddate=2027-01-04&rdate=2027-01-07&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-f5" data-scope="overseas" data-cat="flight">
+      <div class="thumb t-kix">
+        <span class="thumb-badge">2박 3일</span>
+        <div><div class="thumb-code">KIX</div><div class="thumb-sub">인천→오사카</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 트리니티항공</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-f5" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">오사카 2박 3일 땡처리 왕복</h3>
+        <div class="deal-spec">2027.01.03(일)~01.05(화) · 세금 포함 1인</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">290,000원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=kix&ddate=2027-01-03&rdate=2027-01-05&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-f6" data-scope="overseas" data-cat="flight">
+      <div class="thumb t-pqc">
+        <span class="thumb-badge">4박 5일</span>
+        <div><div class="thumb-code">PQC</div><div class="thumb-sub">인천→푸꾸옥</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 트리니티항공</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-f6" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">푸꾸옥 4박 5일 땡처리 왕복</h3>
+        <div class="deal-spec">2027.01.03(일)~01.07(목) · 세금 포함 1인</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">300,000원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=pqc&ddate=2027-01-03&rdate=2027-01-07&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-f7" data-scope="overseas" data-cat="flight">
+      <div class="thumb t-cts">
+        <span class="thumb-badge">3박 4일</span>
+        <div><div class="thumb-code">CTS</div><div class="thumb-sub">인천→삿포로</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 제주항공</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-f7" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">삿포로 3박 4일 땡처리 왕복</h3>
+        <div class="deal-spec">2027.01.05(화)~01.08(금) · 세금 포함 1인</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">379,000원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=cts&ddate=2027-01-05&rdate=2027-01-08&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-h1" data-scope="overseas" data-cat="hotel">
+      <div class="thumb t-hotel">
+        <span class="thumb-badge hot">53%↓</span>
+        <div><div class="thumb-code">OSAKA</div><div class="thumb-sub">난바</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">숙소 · 2박 · 성인 2인</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-h1" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">DC 사쿠라 호텔 - 난바 지점</h3>
+        <div class="deal-spec">01.03~01.05 2박 · 스탠다드 퀸룸 · 8.9 (393) · 환불 불가</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">81,994원</span>
+            <div class="price-main"><span class="disc">53%</span><span class="price-now">38,502원~</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=219&hotelId=136927060&checkIn=2027-01-03&checkOut=2027-01-05&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-h2" data-scope="overseas" data-cat="hotel">
+      <div class="thumb t-hotel">
+        <span class="thumb-badge">45%↓</span>
+        <div><div class="thumb-code">OSAKA</div><div class="thumb-sub">닛폰바시</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">숙소 · 2박 · 성인 2인</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-h2" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">구로몬 크리스탈 호텔</h3>
+        <div class="deal-spec">01.03~01.05 2박 · 스탠다드 트윈룸 · 8.9 (757) · 무료 취소</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">89,034원</span>
+            <div class="price-main"><span class="disc">45%</span><span class="price-now">49,071원~</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=219&hotelId=21868895&checkIn=2027-01-03&checkOut=2027-01-05&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-h3" data-scope="overseas" data-cat="hotel">
+      <div class="thumb t-beach">
+        <span class="thumb-badge hot">77%↓</span>
+        <div><div class="thumb-code">DANANG</div><div class="thumb-sub">한강·용다리</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">숙소 · 3박 · 조식 2인 포함</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-h3" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">산 마리노 부티크 다낭</h3>
+        <div class="deal-spec">01.04~01.07 3박 · 디럭스 트윈룸 · 9.4 (3,275)</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">281,645원</span>
+            <div class="price-main"><span class="disc">77%</span><span class="price-now">64,149원~</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=1356&hotelId=12173614&checkIn=2027-01-04&checkOut=2027-01-07&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-h4" data-scope="overseas" data-cat="hotel">
+      <div class="thumb t-beach">
+        <span class="thumb-badge">66%↓</span>
+        <div><div class="thumb-code">DANANG</div><div class="thumb-sub">미케 비치</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">숙소 · 3박 · 조식 2인 포함</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-h4" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">하이안 비치 호텔 &amp; 스파</h3>
+        <div class="deal-spec">01.04~01.07 3박 · 9.5 (700+) · 해변 바로 앞</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">231,487원</span>
+            <div class="price-main"><span class="disc">66%</span><span class="price-now">78,741원~</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=1356&hotelId=20027768&checkIn=2027-01-04&checkOut=2027-01-07&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-a1" data-scope="overseas" data-cat="activity">
+      <div class="thumb t-tyo">
+        <span class="thumb-badge hot">스페셜 특가</span>
+        <div><div class="thumb-code">TOKYO</div><div class="thumb-sub">도요스</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">액티비티 · 클룩</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-a1" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">팀랩 플래닛 도쿄 티켓</h3>
+        <div class="deal-spec">상시 예약 · 4.7★ 22.5K 리뷰 · 무료 기프트</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">29,600원~</span></div>
+          </div>
+          <a class="book-btn" href="https://www.klook.com/ko/activity/25300-teamlab-planets-toyosu-tokyo-ticket/?aid=147909" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-a2" data-scope="overseas" data-cat="activity">
+      <div class="thumb t-kix">
+        <span class="thumb-badge hot">1+1</span>
+        <div><div class="thumb-code">OSAKA</div><div class="thumb-sub">유니버설</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">액티비티 · 클룩</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-a2" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">USJ [1+1 프로모션] 1일 스튜디오 패스</h3>
+        <div class="deal-spec">2027.01.01~02.28 방문 · 2장 97,700원 (1인 48,850원)</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">97,700원~</span></div>
+          </div>
+          <a class="book-btn" href="https://www.klook.com/ko/activity/46604-universal-studios-japan-e-ticket-osaka-qr-code-direct-entry/?aid=147909" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-a3" data-scope="overseas" data-cat="activity">
+      <div class="thumb t-hkg">
+        <span class="thumb-badge">20%↓</span>
+        <div><div class="thumb-code">HONG KONG</div><div class="thumb-sub">란타우</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">액티비티 · 클룩</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-a3" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">홍콩 디즈니랜드 1일 파크 티켓</h3>
+        <div class="deal-spec">미드위크(수) 96,500원 · 지정일 티켓 101,900원~ · 4.8★ 193.7K</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">129,100원</span>
+            <div class="price-main"><span class="disc">20%</span><span class="price-now">96,500원~</span></div>
+          </div>
+          <a class="book-btn" href="https://www.klook.com/ko/activity/39-hong-kong-disneyland-resort-hong-kong/?aid=147909" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="ov-a4" data-scope="overseas" data-cat="activity">
+      <div class="thumb t-dps">
+        <span class="thumb-badge">만타 포인트</span>
+        <div><div class="thumb-code">BALI</div><div class="thumb-sub">누사페니다</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">액티비티 · 클룩</span>
+          <button type="button" class="bm-btn" data-bookmark="ov-a4" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">누사페니다 스노클링 체험</h3>
+        <div class="deal-spec">만타베이·월베이 4포인트 · 3.9★ 388 리뷰</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">11,700원~</span></div>
+          </div>
+          <a class="book-btn" href="https://www.klook.com/ko/activity/49082-snorkeling-experience-nusa-penida/?aid=147909" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-f1" data-scope="domestic" data-cat="flight">
+      <div class="thumb t-cju">
+        <span class="thumb-badge hot">초특가</span>
+        <div><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 이스타항공</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-f1" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">김포-제주 2박 3일 왕복 초특가</h3>
+        <div class="deal-spec">2027.01.06(수)~01.08(금) · 위탁 15kg 포함</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">50,300원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-06&rdate=2027-01-08&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-f2" data-scope="domestic" data-cat="flight">
+      <div class="thumb t-cju">
+        <span class="thumb-badge">평일 출발</span>
+        <div><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 트리니티항공</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-f2" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">김포-제주 2박 3일 왕복 특가</h3>
+        <div class="deal-spec">2027.01.13(수)~01.15(금) · 위탁 15kg 포함</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">58,600원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-13&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-f3" data-scope="domestic" data-cat="flight">
+      <div class="thumb t-cju">
+        <span class="thumb-badge">저녁 출발</span>
+        <div><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">항공권 · 에어부산</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-f3" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">김포-제주 2박 3일 왕복 특가</h3>
+        <div class="deal-spec">2027.01.18(월)~01.20(수) · 17:40 출발 · 위탁 15kg</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <div class="price-main"><span class="price-now">60,300원</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-18&rdate=2027-01-20&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-h1" data-scope="domestic" data-cat="hotel">
+      <div class="thumb t-hotel">
+        <span class="thumb-badge hot">46%↓</span>
+        <div><div class="thumb-code">JEJU</div><div class="thumb-sub">제주시 노형</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">숙소 · 1박 · 성인 2인</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-h1" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">제니아 호텔</h3>
+        <div class="deal-spec">01.14(목) 1박 · 스탠다드 더블룸 · 8.3 (1,088) · 무료 취소</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">112,196원</span>
+            <div class="price-main"><span class="disc">46%</span><span class="price-now">60,275원~</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=5085202&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-h2" data-scope="domestic" data-cat="hotel">
+      <div class="thumb t-hotel">
+        <span class="thumb-badge">타임세일</span>
+        <div><div class="thumb-code">JEJU</div><div class="thumb-sub">함덕 해변</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">숙소 · 1박 · 성인 2인</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-h2" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">함덕비치스테이제주</h3>
+        <div class="deal-spec">01.14(목) 1박 · 코너 미니 더블룸 · 8.6 (1,503)</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">55,000원</span>
+            <div class="price-main"><span class="disc">11%</span><span class="price-now">48,950원~</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=100054655&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-h3" data-scope="domestic" data-cat="hotel">
+      <div class="thumb t-hotel">
+        <span class="thumb-badge hot">53%↓</span>
+        <div><div class="thumb-code">JEJU</div><div class="thumb-sub">이호테우</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">숙소 · 1박 · 성인 2인</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-h3" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">신라스테이 플러스 제주 이호테우</h3>
+        <div class="deal-spec">01.14(목) 1박 · 디럭스 더블룸(가든뷰) · 9.2 (732) · 무료 취소</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">333,666원</span>
+            <div class="price-main"><span class="disc">53%</span><span class="price-now">158,390원~</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=117574171&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-h4" data-scope="domestic" data-cat="hotel">
+      <div class="thumb t-hotel">
+        <span class="thumb-badge">20%↓</span>
+        <div><div class="thumb-code">JEJU</div><div class="thumb-sub">탑동</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">숙소 · 1박 · 성인 2인</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-h4" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">호텔 휘슬락 제주</h3>
+        <div class="deal-spec">01.14(목) 1박 · 디럭스 트윈룸 · 8.8 (2,379) · 무료 취소</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">96,300원</span>
+            <div class="price-main"><span class="disc">20%</span><span class="price-now">77,357원~</span></div>
+          </div>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=6633704&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-a1" data-scope="domestic" data-cat="activity">
+      <div class="thumb t-spa">
+        <span class="thumb-badge">4.7★</span>
+        <div><div class="thumb-code">9.81</div><div class="thumb-sub">제주 애월</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">액티비티 · 클룩</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-a1" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">제주 9.81 파크 티켓</h3>
+        <div class="deal-spec">내일부터 이용 가능 · 40K+ 선택 · 무료 취소</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">34,500원</span>
+            <div class="price-main"><span class="price-now">33,800원~</span></div>
+          </div>
+          <a class="book-btn" href="https://www.klook.com/ko/activity/51021-jeju-981-park-e-ticket/?aid=147909" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-a2" data-scope="domestic" data-cat="activity">
+      <div class="thumb t-spa">
+        <span class="thumb-badge hot">17%↓</span>
+        <div><div class="thumb-code">NANTA</div><div class="thumb-sub">제주시</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">액티비티 · 클룩</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-a2" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">제주 난타 쇼 티켓</h3>
+        <div class="deal-spec">내일부터 이용 가능 · 4.8★ 10K+ 선택</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">37,000원</span>
+            <div class="price-main"><span class="disc">17%</span><span class="price-now">30,600원~</span></div>
+          </div>
+          <a class="book-btn" href="https://www.klook.com/ko/activity/342-nanta-show-jeju/?aid=147909" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-a3" data-scope="domestic" data-cat="activity">
+      <div class="thumb t-cju">
+        <span class="thumb-badge hot">30%↓</span>
+        <div><div class="thumb-code">TOUR</div><div class="thumb-sub">제주도 출발</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">액티비티 · 클룩</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-a3" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">제주 1일 투어 (유네스코 유적지 &amp; 노쇼핑)</h3>
+        <div class="deal-spec">내일부터 이용 가능 · 4.9★ 20K+ 선택 · 무료 취소</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">88,700원</span>
+            <div class="price-main"><span class="disc">30%</span><span class="price-now">62,100원~</span></div>
+          </div>
+          <a class="book-btn" href="https://www.klook.com/ko/activity/346-eastern-jeju-discovery-jeju/?aid=147909" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deal-card" data-id="dm-a4" data-scope="domestic" data-cat="activity">
+      <div class="thumb t-spa">
+        <span class="thumb-badge">13%↓</span>
+        <div><div class="thumb-code">SHOW</div><div class="thumb-sub">제주</div></div>
+      </div>
+      <div class="deal-body">
+        <div class="deal-top">
+          <span class="deal-meta">액티비티 · 클룩</span>
+          <button type="button" class="bm-btn" data-bookmark="dm-a4" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
+        </div>
+        <h3 class="deal-title">제주 스카이워터쇼 관람권</h3>
+        <div class="deal-spec">지정일 입장 · 즉시 확정</div>
+        <div class="deal-foot">
+          <div class="price-box">
+            <span class="price-orig">27,000원</span>
+            <div class="price-main"><span class="disc">13%</span><span class="price-now">23,400원~</span></div>
+          </div>
+          <a class="book-btn" href="https://www.klook.com/ko/activity/194221-sky-water-show-ticket-in-jeju/?aid=147909" target="_blank" rel="noopener">예매 →</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="empty is-hidden" id="empty-state">조건에 맞는 특가가 아직 없어요.<br>필터를 바꿔 다른 티켓을 확인해 보세요!</div>
+  </main>
+
+  <p class="aff-note">일부 예약 링크는 Trip.com·Klook 제휴 링크가 포함되어 있으며, 예매 시 메이커에게 소정의 수수료가 지급될 수 있습니다.</p>
+  <p class="aff-note">가격은 2026.12.25 기준 조회값이며 실시간으로 변동될 수 있습니다. 항공권은 캐치프로그·트립닷컴, 숙소·액티비티는 트립닷컴·클룩에서 확인한 값입니다.</p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var state = { scope: "overseas", cat: "all", savedOnly: false };
+  var CAT_NAME = { all: "전체", flight: "항공권", hotel: "숙소", activity: "액티비티" };
+  var tickets = Array.prototype.slice.call(document.querySelectorAll(".deal-card"));
+
+  function isSaved(id) {
+    try { return localStorage.getItem("bookmark_" + id) === "1"; } catch (e) { return false; }
+  }
+  function setSaved(id, val) {
+    try {
+      if (val) localStorage.setItem("bookmark_" + id, "1");
+      else localStorage.removeItem("bookmark_" + id);
+    } catch (e) {}
+  }
+  function showToast(msg) {
+    var t = document.getElementById("toast");
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(function () { t.classList.remove("show"); }, 1600);
+  }
+
+  function updateView() {
+    var savedCount = 0, visibleCount = 0;
+
+    tickets.forEach(function (el) {
+      var id = el.getAttribute("data-id");
+      var sc = el.getAttribute("data-scope");
+      var ct = el.getAttribute("data-cat");
+      var saved = isSaved(id);
+      if (saved) savedCount++;
+
+      var btn = el.querySelector("[data-bookmark]");
+      if (btn) btn.setAttribute("aria-pressed", saved ? "true" : "false");
+
+      var show = (sc === state.scope) && (state.cat === "all" || ct === state.cat) && (!state.savedOnly || saved);
+      if (show) {
+        el.classList.remove("is-hidden");
+        visibleCount++;
+      } else {
+        el.classList.add("is-hidden");
+      }
+    });
+
+    document.getElementById("saved-count").textContent = savedCount;
+
+    var scopeButtons = document.querySelectorAll(".scope-btn");
+    for (var i = 0; i < scopeButtons.length; i++) {
+      scopeButtons[i].setAttribute("aria-selected", scopeButtons[i].getAttribute("data-scope") === state.scope ? "true" : "false");
+    }
+    var catButtons = document.querySelectorAll(".cat-chip");
+    for (var j = 0; j < catButtons.length; j++) {
+      catButtons[j].setAttribute("aria-selected", catButtons[j].getAttribute("data-cat") === state.cat ? "true" : "false");
+    }
+    document.getElementById("saved-only-btn").setAttribute("aria-pressed", state.savedOnly ? "true" : "false");
+
+    var sName = state.scope === "overseas" ? "해외" : "국내";
+    document.getElementById("result-label").textContent = sName + " · " + (CAT_NAME[state.cat] || "전체") + " (" + visibleCount + ")";
+
+    var emptyEl = document.getElementById("empty-state");
+    if (visibleCount === 0) emptyEl.classList.remove("is-hidden");
+    else emptyEl.classList.add("is-hidden");
+  }
+
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+
+    var sb = t.closest(".scope-btn");
+    if (sb) { state.scope = sb.getAttribute("data-scope"); updateView(); return; }
+    var cb = t.closest(".cat-chip");
+    if (cb) { state.cat = cb.getAttribute("data-cat"); updateView(); return; }
+    var sv = t.closest("#saved-only-btn");
+    if (sv) { state.savedOnly = !state.savedOnly; updateView(); return; }
+    var bm = t.closest("[data-bookmark]");
+    if (bm) {
+      var id = bm.getAttribute("data-bookmark");
+      var next = !isSaved(id);
+      setSaved(id, next);
+      showToast(next ? "찜 목록에 담았어요" : "찜을 해제했어요");
+      updateView();
+    }
+  });
+
+  updateView();
+})();
+</script>
+</body>
+</html>
