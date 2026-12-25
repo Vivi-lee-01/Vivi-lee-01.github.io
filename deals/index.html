@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>트래픽커 TRAPICKER — 오늘의 땡처리 항공권·호텔·액티비티</title>
-<meta name="description" content="오늘 기준 진짜 땡처리만 모았습니다. 인천→홍콩 왕복 199,000원, 하노이 3박 4일 249,000원, 다낭 3박 4일 279,000원. 항공권·호텔·액티비티 특가 26건을 매일 아침 08:30 업데이트해요.">
+<title>트레블픽커 TRAVELPICKER — 오늘의 땡처리 항공권·호텔·액티비티</title>
+<meta name="description" content="오늘 기준 진짜 땡처리만 모았습니다. 인천→칭다오 왕복 227,900원, 상하이 321,900원, 오사카 322,800원. 항공권·호텔·액티비티 특가 26건을 매일 아침 08:30 업데이트해요.">
 <meta name="theme-color" content="#F5F6F8">
 <link rel="canonical" href="https://vivi-lee-01.github.io/deals/">
-<meta property="og:site_name" content="트래픽커 TRAPICKER">
+<meta property="og:site_name" content="트레블픽커 TRAVELPICKER">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vivi-lee-01.github.io/deals/">
-<meta property="og:title" content="트래픽커 TRAPICKER — 오늘의 땡처리 항공권·호텔·액티비티">
-<meta property="og:description" content="12.25 기준 인천→홍콩 왕복 199,000원! 매일 아침 08:30 갱신되는 진짜 땡처리 특가 26건을 한눈에.">
-<meta property="og:image" content="https://vivi-lee-01.github.io/deals/spot-hkg.png">
-<meta property="og:image:width" content="1344">
-<meta property="og:image:height" content="756">
+<meta property="og:title" content="트레블픽커 TRAVELPICKER — 오늘의 땡처리 항공권·호텔·액티비티">
+<meta property="og:description" content="12.26 기준 인천→칭다오 왕복 227,900원! 매일 아침 08:30 갱신되는 진짜 땡처리 특가 26건을 한눈에.">
+<meta property="og:image" content="https://vivi-lee-01.github.io/deals/spot-qingdao.webp">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="트래픽커 TRAPICKER — 오늘의 땡처리 항공권·호텔·액티비티">
-<meta name="twitter:description" content="12.25 기준 인천→홍콩 왕복 199,000원! 매일 아침 08:30 갱신되는 진짜 땡처리 특가 26건을 한눈에.">
-<meta name="twitter:image" content="https://vivi-lee-01.github.io/deals/spot-hkg.png">
+<meta name="twitter:title" content="트레블픽커 TRAVELPICKER — 오늘의 땡처리 항공권·호텔·액티비티">
+<meta name="twitter:description" content="12.26 기준 인천→칭다오 왕복 227,900원! 매일 아침 08:30 갱신되는 진짜 땡처리 특가 26건을 한눈에.">
+<meta name="twitter:image" content="https://vivi-lee-01.github.io/deals/spot-qingdao.webp">
 <style>
   :root {
     --ground: #F5F6F8;
@@ -212,9 +212,9 @@
   }
   .spot-card > * { position: relative; z-index: 1; }
   .spot-card:active { transform: scale(.98); }
-  .spot-hkg { background-image: url("spot-hkg.png"); }
-  .spot-han { background-image: url("spot-han.png"); }
-  .spot-dad { background-image: url("spot-dad.png"); }
+  .spot-qingdao { background-image: url("spot-qingdao.webp"); }
+  .spot-shanghai { background-image: url("spot-shanghai.webp"); }
+  .spot-osaka { background-image: url("spot-osaka.webp"); }
   .spot-tag {
     align-self: flex-start;
     background: rgb(255 255 255 / .22);
@@ -301,52 +301,73 @@
     min-width: 0;
   }
   .thumb {
-    width: 88px;
-    min-height: 98px;
+    width: 98px;
+    min-height: 114px;
     border-radius: 14px;
     flex-shrink: 0;
     position: relative;
     overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: 8px;
     color: #FFFFFF;
+    background: var(--fill);
   }
-  .t-hkg { background: linear-gradient(155deg, #BE123C, #FB7185); }
-  .t-dad { background: linear-gradient(155deg, #0D9488, #2DD4BF); }
-  .t-cts { background: linear-gradient(155deg, #4338CA, #818CF8); }
-  .t-dps { background: linear-gradient(155deg, #D97706, #FBBF24); }
-  .t-tyo { background: linear-gradient(155deg, #7C3AED, #A78BFA); }
-  .t-cju { background: linear-gradient(155deg, #047857, #34D399); }
-  .t-hotel { background: linear-gradient(155deg, #1E3A8A, #3B82F6); }
-  .t-spa { background: linear-gradient(155deg, #0F766E, #5EEAD4); }
-  .t-han { background: linear-gradient(155deg, #B91C1C, #FB923C); }
-  .t-spn { background: linear-gradient(155deg, #0E7490, #67E8F9); }
-  .t-kix { background: linear-gradient(155deg, #6D28D9, #C4B5FD); }
-  .t-pqc { background: linear-gradient(155deg, #C2410C, #FDBA74); }
-  .t-beach { background: linear-gradient(155deg, #0E7490, #5EEAD4); }
+  .thumb-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+  .thumb::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgb(10 14 23 / .72) 0%, rgb(10 14 23 / .08) 52%, rgb(10 14 23 / .30) 100%);
+    pointer-events: none;
+  }
 
   .thumb-badge {
-    align-self: flex-start;
-    background: rgb(0 0 0 / .32);
+    position: absolute;
+    top: 7px;
+    left: 7px;
+    z-index: 1;
+    background: rgb(0 0 0 / .42);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
     padding: 2px 6px;
     border-radius: 6px;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 0.02em;
+    max-width: calc(100% - 14px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .thumb-badge.hot { background: #F43F5E; }
+  .thumb-text {
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: 7px;
+    z-index: 1;
+  }
   .thumb-code {
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 800;
     letter-spacing: 0.03em;
     line-height: 1.1;
+    text-shadow: 0 1px 2px rgb(0 0 0 / .45);
   }
   .thumb-sub {
     font-size: 10px;
-    opacity: .85;
+    opacity: .9;
     font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-shadow: 0 1px 2px rgb(0 0 0 / .45);
   }
 
   .deal-body {
@@ -510,7 +531,7 @@
 <div class="wrap">
   <header class="topbar">
     <div class="brand-row">
-      <div class="brand">트래픽커<span class="brand-dot">.</span></div>
+      <div class="brand">트레블픽커<span class="brand-dot">.</span></div>
       <div class="scope-seg" role="tablist" aria-label="지역 구분">
         <button type="button" class="scope-btn" data-scope="overseas" aria-selected="true">해외</button>
         <button type="button" class="scope-btn" data-scope="domestic" aria-selected="false">국내</button>
@@ -522,36 +543,36 @@
     </button>
   </header>
 
-  <p class="tagline"><strong>TRAPICKER</strong> · 매일 아침 08:30, 진짜 땡처리만 모아 업데이트</p>
+  <p class="tagline"><strong>TRAVELPICKER</strong> · 매일 아침 08:30, 진짜 땡처리만 모아 업데이트</p>
 
   <section aria-label="오늘의 땡처리 TOP 3">
     <div class="section-head" style="margin-bottom:8px;">
       <h2 class="section-title">🔥 오늘의 땡처리 TOP 3</h2>
-      <span class="section-sub">12.25 실측 기준</span>
+      <span class="section-sub">12.26 실측 기준</span>
     </div>
     <div class="spot-row">
-      <a class="spot-card spot-hkg" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=hkg&ddate=2027-01-11&rdate=2027-01-11&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">
+      <a class="spot-card spot-qingdao" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=tao&ddate=2027-01-11&rdate=2027-01-14&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">
         <span class="spot-tag">최저가 · 인천 직항</span>
         <div>
-          <div class="spot-name">홍콩 왕복 19.9만</div>
-          <div class="spot-meta">1.11(월) 당일 · 제주항공</div>
-          <div class="spot-price">199,000원</div>
+          <div class="spot-name">칭다오 왕복 22.8만</div>
+          <div class="spot-meta">1.11(월)~1.14(목) · 진에어</div>
+          <div class="spot-price">227,900원</div>
         </div>
       </a>
-      <a class="spot-card spot-han" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=han&ddate=2027-01-02&rdate=2027-01-05&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">
-        <span class="spot-tag">3박 4일 · 인천 직항</span>
+      <a class="spot-card spot-shanghai" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=pvg&ddate=2027-01-12&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">
+        <span class="spot-tag">3박 4일 · 옌타이 경유</span>
         <div>
-          <div class="spot-name">하노이 왕복 24.9만</div>
-          <div class="spot-meta">1.2(토)~1.5(화) · 파라타항공</div>
-          <div class="spot-price">249,000원</div>
+          <div class="spot-name">상하이 왕복 32.2만</div>
+          <div class="spot-meta">1.12(화)~1.15(금) · 중국동방항공</div>
+          <div class="spot-price">321,900원</div>
         </div>
       </a>
-      <a class="spot-card spot-dad" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=dad&ddate=2027-01-04&rdate=2027-01-07&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">
+      <a class="spot-card spot-osaka" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=kix&ddate=2027-01-12&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">
         <span class="spot-tag">3박 4일 · 인천 직항</span>
         <div>
-          <div class="spot-name">다낭 왕복 27.9만</div>
-          <div class="spot-meta">1.4(월)~1.7(목) · 트리니티항공</div>
-          <div class="spot-price">279,000원</div>
+          <div class="spot-name">오사카 왕복 32.3만</div>
+          <div class="spot-meta">1.12(화)~1.15(금) · 트리니티항공</div>
+          <div class="spot-price">322,800원</div>
         </div>
       </a>
     </div>
@@ -577,156 +598,164 @@
 
   <main class="grid" id="deal-grid">
     <article class="deal-card" data-id="ov-f1" data-scope="overseas" data-cat="flight">
-      <div class="thumb t-hkg">
+      <div class="thumb">
+        <img class="thumb-img" src="th-qingdao.jpg" alt="인천→칭다오 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">최저가</span>
-        <div><div class="thumb-code">HKG</div><div class="thumb-sub">인천→홍콩</div></div>
+        <div class="thumb-text"><div class="thumb-code">TAO</div><div class="thumb-sub">인천→칭다오</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
-          <span class="deal-meta">항공권 · 제주항공</span>
+          <span class="deal-meta">항공권 · 진에어</span>
           <button type="button" class="bm-btn" data-bookmark="ov-f1" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
         </div>
-        <h3 class="deal-title">홍콩 당일 땡처리 왕복</h3>
-        <div class="deal-spec">2027.01.11(월) · 당일 · 세금 포함 1인</div>
+        <h3 class="deal-title">칭다오 3박 4일 왕복 최저가</h3>
+        <div class="deal-spec">2027.01.11(월)~01.14(목) · 직항 1시간55분 · 위탁 15kg · 07:20 출발</div>
         <div class="deal-foot">
           <div class="price-box">
-            <div class="price-main"><span class="price-now">199,000원</span></div>
+            <div class="price-main"><span class="price-now">227,900원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=hkg&ddate=2027-01-11&rdate=2027-01-11&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=tao&ddate=2027-01-11&rdate=2027-01-14&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-f2" data-scope="overseas" data-cat="flight">
-      <div class="thumb t-spn">
-        <span class="thumb-badge">당일</span>
-        <div><div class="thumb-code">SPN</div><div class="thumb-sub">인천→사이판</div></div>
+      <div class="thumb">
+        <img class="thumb-img" src="th-shanghai.jpg" alt="인천→상하이 감성샷" loading="lazy" decoding="async">
+        <span class="thumb-badge">3박 4일</span>
+        <div class="thumb-text"><div class="thumb-code">PVG</div><div class="thumb-sub">인천→상하이</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
-          <span class="deal-meta">항공권 · 제주항공</span>
+          <span class="deal-meta">항공권 · 중국동방항공</span>
           <button type="button" class="bm-btn" data-bookmark="ov-f2" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
         </div>
-        <h3 class="deal-title">사이판 당일 땡처리 왕복</h3>
-        <div class="deal-spec">2027.01.25(월) · 당일 · 세금 포함 1인</div>
+        <h3 class="deal-title">상하이 3박 4일 왕복 최저가</h3>
+        <div class="deal-spec">2027.01.12(화)~01.15(금) · 옌타이 2시간20분 경유 · 위탁 23kg</div>
         <div class="deal-foot">
           <div class="price-box">
-            <div class="price-main"><span class="price-now">239,000원</span></div>
+            <div class="price-main"><span class="price-now">321,900원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=spn&ddate=2027-01-25&rdate=2027-01-25&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=pvg&ddate=2027-01-12&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-f3" data-scope="overseas" data-cat="flight">
-      <div class="thumb t-han">
-        <span class="thumb-badge hot">3박 4일</span>
-        <div><div class="thumb-code">HAN</div><div class="thumb-sub">인천→하노이</div></div>
+      <div class="thumb">
+        <img class="thumb-img" src="th-osaka.jpg" alt="인천→오사카 감성샷" loading="lazy" decoding="async">
+        <span class="thumb-badge hot">직항</span>
+        <div class="thumb-text"><div class="thumb-code">KIX</div><div class="thumb-sub">인천→오사카</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
-          <span class="deal-meta">항공권 · 파라타항공</span>
+          <span class="deal-meta">항공권 · 트리니티항공</span>
           <button type="button" class="bm-btn" data-bookmark="ov-f3" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
         </div>
-        <h3 class="deal-title">하노이 3박 4일 땡처리 왕복</h3>
-        <div class="deal-spec">2027.01.02(토)~01.05(화) · 세금 포함 1인</div>
+        <h3 class="deal-title">오사카 3박 4일 왕복 최저가</h3>
+        <div class="deal-spec">2027.01.12(화)~01.15(금) · 직항 1시간50분 · 위탁 15kg · 20:20 출발</div>
         <div class="deal-foot">
           <div class="price-box">
-            <div class="price-main"><span class="price-now">249,000원</span></div>
+            <div class="price-main"><span class="price-now">322,800원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=han&ddate=2027-01-02&rdate=2027-01-05&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=kix&ddate=2027-01-12&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-f4" data-scope="overseas" data-cat="flight">
-      <div class="thumb t-dad">
-        <span class="thumb-badge">3박 4일</span>
-        <div><div class="thumb-code">DAD</div><div class="thumb-sub">인천→다낭</div></div>
+      <div class="thumb">
+        <img class="thumb-img" src="th-hongkong.jpg" alt="인천→홍콩 감성샷" loading="lazy" decoding="async">
+        <span class="thumb-badge">당일</span>
+        <div class="thumb-text"><div class="thumb-code">HKG</div><div class="thumb-sub">인천→홍콩</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
-          <span class="deal-meta">항공권 · 트리니티항공</span>
+          <span class="deal-meta">항공권 · 홍콩 익스프레스항공</span>
           <button type="button" class="bm-btn" data-bookmark="ov-f4" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
         </div>
-        <h3 class="deal-title">다낭 3박 4일 땡처리 왕복</h3>
-        <div class="deal-spec">2027.01.04(월)~01.07(목) · 세금 포함 1인</div>
+        <h3 class="deal-title">홍콩 당일 왕복 최저가</h3>
+        <div class="deal-spec">2027.01.11(월) 당일 · 직항 4시간05분 · 06:45 출발</div>
         <div class="deal-foot">
           <div class="price-box">
-            <div class="price-main"><span class="price-now">279,000원</span></div>
+            <div class="price-main"><span class="price-now">348,700원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=dad&ddate=2027-01-04&rdate=2027-01-07&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=hkg&ddate=2027-01-11&rdate=2027-01-11&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-f5" data-scope="overseas" data-cat="flight">
-      <div class="thumb t-kix">
-        <span class="thumb-badge">2박 3일</span>
-        <div><div class="thumb-code">KIX</div><div class="thumb-sub">인천→오사카</div></div>
+      <div class="thumb">
+        <img class="thumb-img" src="th-danang.jpg" alt="인천→다낭 감성샷" loading="lazy" decoding="async">
+        <span class="thumb-badge hot">직항</span>
+        <div class="thumb-text"><div class="thumb-code">DAD</div><div class="thumb-sub">인천→다낭</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
-          <span class="deal-meta">항공권 · 트리니티항공</span>
+          <span class="deal-meta">항공권 · 비엣젯항공</span>
           <button type="button" class="bm-btn" data-bookmark="ov-f5" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
         </div>
-        <h3 class="deal-title">오사카 2박 3일 땡처리 왕복</h3>
-        <div class="deal-spec">2027.01.03(일)~01.05(화) · 세금 포함 1인</div>
+        <h3 class="deal-title">다낭 3박 4일 왕복 최저가</h3>
+        <div class="deal-spec">2027.01.12(화)~01.15(금) · 직항 5시간05분 · 위탁 15kg · 23:50 출발</div>
         <div class="deal-foot">
           <div class="price-box">
-            <div class="price-main"><span class="price-now">290,000원</span></div>
+            <div class="price-main"><span class="price-now">354,900원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=kix&ddate=2027-01-03&rdate=2027-01-05&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=dad&ddate=2027-01-12&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-f6" data-scope="overseas" data-cat="flight">
-      <div class="thumb t-pqc">
-        <span class="thumb-badge">4박 5일</span>
-        <div><div class="thumb-code">PQC</div><div class="thumb-sub">인천→푸꾸옥</div></div>
+      <div class="thumb">
+        <img class="thumb-img" src="th-tokyo.jpg" alt="인천→도쿄 감성샷" loading="lazy" decoding="async">
+        <span class="thumb-badge">오사카 경유</span>
+        <div class="thumb-text"><div class="thumb-code">NRT</div><div class="thumb-sub">인천→도쿄</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
-          <span class="deal-meta">항공권 · 트리니티항공</span>
+          <span class="deal-meta">항공권 · 트리니티항공+피치항공</span>
           <button type="button" class="bm-btn" data-bookmark="ov-f6" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
         </div>
-        <h3 class="deal-title">푸꾸옥 4박 5일 땡처리 왕복</h3>
-        <div class="deal-spec">2027.01.03(일)~01.07(목) · 세금 포함 1인</div>
+        <h3 class="deal-title">도쿄(나리타) 3박 4일 왕복 최저가</h3>
+        <div class="deal-spec">2027.01.12(화)~01.15(금) · 오사카 9시간40분 경유 · 총 12시간55분</div>
         <div class="deal-foot">
           <div class="price-box">
-            <div class="price-main"><span class="price-now">300,000원</span></div>
+            <div class="price-main"><span class="price-now">382,800원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=pqc&ddate=2027-01-03&rdate=2027-01-07&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=nrt&ddate=2027-01-12&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-f7" data-scope="overseas" data-cat="flight">
-      <div class="thumb t-cts">
-        <span class="thumb-badge">3박 4일</span>
-        <div><div class="thumb-code">CTS</div><div class="thumb-sub">인천→삿포로</div></div>
+      <div class="thumb">
+        <img class="thumb-img" src="th-hanoi.jpg" alt="인천→하노이 감성샷" loading="lazy" decoding="async">
+        <span class="thumb-badge">청두 경유</span>
+        <div class="thumb-text"><div class="thumb-code">HAN</div><div class="thumb-sub">인천→하노이</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
-          <span class="deal-meta">항공권 · 제주항공</span>
+          <span class="deal-meta">항공권 · 쓰촨항공</span>
           <button type="button" class="bm-btn" data-bookmark="ov-f7" aria-pressed="false" aria-label="찜하기"><svg class="glyph"><use href="#glyph-heart"></use></svg></button>
         </div>
-        <h3 class="deal-title">삿포로 3박 4일 땡처리 왕복</h3>
-        <div class="deal-spec">2027.01.05(화)~01.08(금) · 세금 포함 1인</div>
+        <h3 class="deal-title">하노이 3박 4일 왕복 최저가</h3>
+        <div class="deal-spec">2027.01.12(화)~01.15(금) · 청두 3시간35분 경유 · 위탁 2×23kg</div>
         <div class="deal-foot">
           <div class="price-box">
-            <div class="price-main"><span class="price-now">379,000원</span></div>
+            <div class="price-main"><span class="price-now">383,000원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=cts&ddate=2027-01-05&rdate=2027-01-08&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=icn&acity=han&ddate=2027-01-12&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-h1" data-scope="overseas" data-cat="hotel">
-      <div class="thumb t-hotel">
+      <div class="thumb">
+        <img class="thumb-img" src="th-hotel-city.jpg" alt="난바 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">53%↓</span>
-        <div><div class="thumb-code">OSAKA</div><div class="thumb-sub">난바</div></div>
+        <div class="thumb-text"><div class="thumb-code">OSAKA</div><div class="thumb-sub">난바</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -740,15 +769,16 @@
             <span class="price-orig">81,994원</span>
             <div class="price-main"><span class="disc">53%</span><span class="price-now">38,502원~</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=219&hotelId=136927060&checkIn=2027-01-03&checkOut=2027-01-05&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=219&hotelId=136927060&checkIn=2027-01-03&checkOut=2027-01-05&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-h2" data-scope="overseas" data-cat="hotel">
-      <div class="thumb t-hotel">
+      <div class="thumb">
+        <img class="thumb-img" src="th-hotel-twin.jpg" alt="닛폰바시 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">45%↓</span>
-        <div><div class="thumb-code">OSAKA</div><div class="thumb-sub">닛폰바시</div></div>
+        <div class="thumb-text"><div class="thumb-code">OSAKA</div><div class="thumb-sub">닛폰바시</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -762,15 +792,16 @@
             <span class="price-orig">89,034원</span>
             <div class="price-main"><span class="disc">45%</span><span class="price-now">49,071원~</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=219&hotelId=21868895&checkIn=2027-01-03&checkOut=2027-01-05&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=219&hotelId=21868895&checkIn=2027-01-03&checkOut=2027-01-05&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-h3" data-scope="overseas" data-cat="hotel">
-      <div class="thumb t-beach">
+      <div class="thumb">
+        <img class="thumb-img" src="th-resort-pool.jpg" alt="한강·용다리 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">77%↓</span>
-        <div><div class="thumb-code">DANANG</div><div class="thumb-sub">한강·용다리</div></div>
+        <div class="thumb-text"><div class="thumb-code">DANANG</div><div class="thumb-sub">한강·용다리</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -784,15 +815,16 @@
             <span class="price-orig">281,645원</span>
             <div class="price-main"><span class="disc">77%</span><span class="price-now">64,149원~</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=1356&hotelId=12173614&checkIn=2027-01-04&checkOut=2027-01-07&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=1356&hotelId=12173614&checkIn=2027-01-04&checkOut=2027-01-07&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-h4" data-scope="overseas" data-cat="hotel">
-      <div class="thumb t-beach">
+      <div class="thumb">
+        <img class="thumb-img" src="th-beach-hotel.jpg" alt="미케 비치 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">66%↓</span>
-        <div><div class="thumb-code">DANANG</div><div class="thumb-sub">미케 비치</div></div>
+        <div class="thumb-text"><div class="thumb-code">DANANG</div><div class="thumb-sub">미케 비치</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -806,15 +838,16 @@
             <span class="price-orig">231,487원</span>
             <div class="price-main"><span class="disc">66%</span><span class="price-now">78,741원~</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=1356&hotelId=20027768&checkIn=2027-01-04&checkOut=2027-01-07&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=1356&hotelId=20027768&checkIn=2027-01-04&checkOut=2027-01-07&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="ov-a1" data-scope="overseas" data-cat="activity">
-      <div class="thumb t-tyo">
+      <div class="thumb">
+        <img class="thumb-img" src="th-teamlab.jpg" alt="도요스 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">스페셜 특가</span>
-        <div><div class="thumb-code">TOKYO</div><div class="thumb-sub">도요스</div></div>
+        <div class="thumb-text"><div class="thumb-code">TOKYO</div><div class="thumb-sub">도요스</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -833,9 +866,10 @@
     </article>
 
     <article class="deal-card" data-id="ov-a2" data-scope="overseas" data-cat="activity">
-      <div class="thumb t-kix">
+      <div class="thumb">
+        <img class="thumb-img" src="th-themepark.jpg" alt="유니버설 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">1+1</span>
-        <div><div class="thumb-code">OSAKA</div><div class="thumb-sub">유니버설</div></div>
+        <div class="thumb-text"><div class="thumb-code">OSAKA</div><div class="thumb-sub">유니버설</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -854,9 +888,10 @@
     </article>
 
     <article class="deal-card" data-id="ov-a3" data-scope="overseas" data-cat="activity">
-      <div class="thumb t-hkg">
+      <div class="thumb">
+        <img class="thumb-img" src="th-castle.jpg" alt="란타우 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">20%↓</span>
-        <div><div class="thumb-code">HONG KONG</div><div class="thumb-sub">란타우</div></div>
+        <div class="thumb-text"><div class="thumb-code">HONG KONG</div><div class="thumb-sub">란타우</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -876,9 +911,10 @@
     </article>
 
     <article class="deal-card" data-id="ov-a4" data-scope="overseas" data-cat="activity">
-      <div class="thumb t-dps">
+      <div class="thumb">
+        <img class="thumb-img" src="th-snorkel.jpg" alt="누사페니다 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">만타 포인트</span>
-        <div><div class="thumb-code">BALI</div><div class="thumb-sub">누사페니다</div></div>
+        <div class="thumb-text"><div class="thumb-code">BALI</div><div class="thumb-sub">누사페니다</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -897,9 +933,10 @@
     </article>
 
     <article class="deal-card" data-id="dm-f1" data-scope="domestic" data-cat="flight">
-      <div class="thumb t-cju">
+      <div class="thumb">
+        <img class="thumb-img" src="th-jeju.jpg" alt="김포↔제주 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">초특가</span>
-        <div><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
+        <div class="thumb-text"><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -912,15 +949,16 @@
           <div class="price-box">
             <div class="price-main"><span class="price-now">50,300원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-06&rdate=2027-01-08&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-06&rdate=2027-01-08&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="dm-f2" data-scope="domestic" data-cat="flight">
-      <div class="thumb t-cju">
+      <div class="thumb">
+        <img class="thumb-img" src="th-jeju.jpg" alt="김포↔제주 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">평일 출발</span>
-        <div><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
+        <div class="thumb-text"><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -933,15 +971,16 @@
           <div class="price-box">
             <div class="price-main"><span class="price-now">58,600원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-13&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-13&rdate=2027-01-15&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="dm-f3" data-scope="domestic" data-cat="flight">
-      <div class="thumb t-cju">
+      <div class="thumb">
+        <img class="thumb-img" src="th-jeju-coast.jpg" alt="김포↔제주 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">저녁 출발</span>
-        <div><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
+        <div class="thumb-text"><div class="thumb-code">CJU</div><div class="thumb-sub">김포↔제주</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -954,15 +993,16 @@
           <div class="price-box">
             <div class="price-main"><span class="price-now">60,300원</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-18&rdate=2027-01-20&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/flights/showfarefirst?dcity=gmp&acity=cju&ddate=2027-01-18&rdate=2027-01-20&triptype=rt&class=y&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="dm-h1" data-scope="domestic" data-cat="hotel">
-      <div class="thumb t-hotel">
+      <div class="thumb">
+        <img class="thumb-img" src="th-hotel-city.jpg" alt="제주시 노형 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">46%↓</span>
-        <div><div class="thumb-code">JEJU</div><div class="thumb-sub">제주시 노형</div></div>
+        <div class="thumb-text"><div class="thumb-code">JEJU</div><div class="thumb-sub">제주시 노형</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -976,15 +1016,16 @@
             <span class="price-orig">112,196원</span>
             <div class="price-main"><span class="disc">46%</span><span class="price-now">60,275원~</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=5085202&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=5085202&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="dm-h2" data-scope="domestic" data-cat="hotel">
-      <div class="thumb t-hotel">
+      <div class="thumb">
+        <img class="thumb-img" src="th-hamdeok.jpg" alt="함덕 해변 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">타임세일</span>
-        <div><div class="thumb-code">JEJU</div><div class="thumb-sub">함덕 해변</div></div>
+        <div class="thumb-text"><div class="thumb-code">JEJU</div><div class="thumb-sub">함덕 해변</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -998,15 +1039,16 @@
             <span class="price-orig">55,000원</span>
             <div class="price-main"><span class="disc">11%</span><span class="price-now">48,950원~</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=100054655&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=100054655&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="dm-h3" data-scope="domestic" data-cat="hotel">
-      <div class="thumb t-hotel">
+      <div class="thumb">
+        <img class="thumb-img" src="th-luxury.jpg" alt="이호테우 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">53%↓</span>
-        <div><div class="thumb-code">JEJU</div><div class="thumb-sub">이호테우</div></div>
+        <div class="thumb-text"><div class="thumb-code">JEJU</div><div class="thumb-sub">이호테우</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -1020,15 +1062,16 @@
             <span class="price-orig">333,666원</span>
             <div class="price-main"><span class="disc">53%</span><span class="price-now">158,390원~</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=117574171&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=117574171&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="dm-h4" data-scope="domestic" data-cat="hotel">
-      <div class="thumb t-hotel">
+      <div class="thumb">
+        <img class="thumb-img" src="th-hotel-twin.jpg" alt="탑동 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">20%↓</span>
-        <div><div class="thumb-code">JEJU</div><div class="thumb-sub">탑동</div></div>
+        <div class="thumb-text"><div class="thumb-code">JEJU</div><div class="thumb-sub">탑동</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -1042,15 +1085,16 @@
             <span class="price-orig">96,300원</span>
             <div class="price-main"><span class="disc">20%</span><span class="price-now">77,357원~</span></div>
           </div>
-          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=6633704&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=trapicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
+          <a class="book-btn" href="https://kr.trip.com/hotels/detail/?cityId=737&hotelId=6633704&checkIn=2027-01-14&checkOut=2027-01-15&adult=2&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">예매 →</a>
         </div>
       </div>
     </article>
 
     <article class="deal-card" data-id="dm-a1" data-scope="domestic" data-cat="activity">
-      <div class="thumb t-spa">
+      <div class="thumb">
+        <img class="thumb-img" src="th-kart.jpg" alt="제주 애월 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">4.7★</span>
-        <div><div class="thumb-code">9.81</div><div class="thumb-sub">제주 애월</div></div>
+        <div class="thumb-text"><div class="thumb-code">9.81</div><div class="thumb-sub">제주 애월</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -1070,9 +1114,10 @@
     </article>
 
     <article class="deal-card" data-id="dm-a2" data-scope="domestic" data-cat="activity">
-      <div class="thumb t-spa">
+      <div class="thumb">
+        <img class="thumb-img" src="th-nanta.jpg" alt="제주시 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">17%↓</span>
-        <div><div class="thumb-code">NANTA</div><div class="thumb-sub">제주시</div></div>
+        <div class="thumb-text"><div class="thumb-code">NANTA</div><div class="thumb-sub">제주시</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -1092,9 +1137,10 @@
     </article>
 
     <article class="deal-card" data-id="dm-a3" data-scope="domestic" data-cat="activity">
-      <div class="thumb t-cju">
+      <div class="thumb">
+        <img class="thumb-img" src="th-jeju-coast.jpg" alt="제주도 출발 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge hot">30%↓</span>
-        <div><div class="thumb-code">TOUR</div><div class="thumb-sub">제주도 출발</div></div>
+        <div class="thumb-text"><div class="thumb-code">TOUR</div><div class="thumb-sub">제주도 출발</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -1114,9 +1160,10 @@
     </article>
 
     <article class="deal-card" data-id="dm-a4" data-scope="domestic" data-cat="activity">
-      <div class="thumb t-spa">
+      <div class="thumb">
+        <img class="thumb-img" src="th-watershow.jpg" alt="제주 감성샷" loading="lazy" decoding="async">
         <span class="thumb-badge">13%↓</span>
-        <div><div class="thumb-code">SHOW</div><div class="thumb-sub">제주</div></div>
+        <div class="thumb-text"><div class="thumb-code">SHOW</div><div class="thumb-sub">제주</div></div>
       </div>
       <div class="deal-body">
         <div class="deal-top">
@@ -1139,7 +1186,7 @@
   </main>
 
   <p class="aff-note">일부 예약 링크는 Trip.com·Klook 제휴 링크가 포함되어 있으며, 예매 시 메이커에게 소정의 수수료가 지급될 수 있습니다.</p>
-  <p class="aff-note">가격은 2026.12.25 기준 조회값이며 실시간으로 변동될 수 있습니다. 항공권은 캐치프로그·트립닷컴, 숙소·액티비티는 트립닷컴·클룩에서 확인한 값입니다.</p>
+  <p class="aff-note">가격은 2026.12.26 00:45 기준 Trip.com·Klook 직접 조회값이며 실시간으로 변동될 수 있습니다. 항공권·숙소는 트립닷컴, 액티비티는 클룩에서 예매할 수 있는 가격만 담았습니다.</p>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
