@@ -1,4 +1,4 @@
-/* 비비의 여행과 식탁 — v6
+/* 비비의 여행과 식탁 — v7
    왼쪽 원색 면 + 오른쪽 사진. 키 컬러를 바꾸려면 --key 한 줄만 고치면 된다. */
 
 :root {
@@ -777,6 +777,146 @@ h1, h2, h3 {
   aspect-ratio: 1;
 }
 
+/* ---------- 수익화·가독성 보강 (2026-12) ---------- */
+.hl {
+  font-weight: 800;
+  background: linear-gradient(to top, rgb(255 95 162 / 0.34) 0 44%, transparent 44%);
+  padding: 0 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.article-content > p > strong {
+  font-weight: 800;
+}
+
+/* 글 기준 안내 */
+.article-content > .post-basis {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin: 0 0 32px;
+  padding: 14px 18px;
+  border-left: 5px solid var(--ink);
+  background: #f7f7f7;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.post-basis strong {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+/* 추천·유형별 안내 카드 */
+.tip-card {
+  margin: 48px 0 52px;
+  padding: clamp(22px, 3.2vw, 34px);
+  background: #fff1f7;
+  border: 2px solid var(--ink);
+}
+
+.tip-card-title {
+  margin: 0 0 16px;
+  font-size: clamp(1.18rem, 1.7vw, 1.38rem);
+  font-weight: 800;
+  line-height: 1.38;
+  letter-spacing: -0.035em;
+}
+
+.article-content .tip-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  list-style: none;
+}
+
+.article-content .tip-list li {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.72;
+}
+
+.tip-list li strong {
+  font-weight: 800;
+  box-shadow: inset 0 -0.4em 0 rgb(255 95 162 / 0.26);
+}
+
+.tip-cta {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 13px 20px;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.4;
+  color: #fff;
+  background: var(--ink);
+  transition: background-color 160ms var(--ease), color 160ms var(--ease);
+}
+
+.tip-cta:hover,
+.tip-cta:focus-visible {
+  color: var(--ink);
+  background: var(--key);
+}
+
+/* 제휴 링크 바로 앞 '구매 이유' 블록 */
+.aff-reason {
+  margin: 64px 0 0;
+  padding: clamp(22px, 3.2vw, 34px);
+  border-top: 4px solid var(--ink);
+  background: #fafafa;
+}
+
+.aff-reason-title {
+  margin-bottom: 20px;
+  font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+  font-weight: 800;
+  line-height: 1.36;
+  letter-spacing: -0.035em;
+}
+
+.aff-reason-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px 26px;
+}
+
+.article-content .aff-reason-item h3 {
+  margin: 0 0 8px;
+  padding-bottom: 8px;
+  border-bottom: 1.5px solid var(--ink);
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.03em;
+}
+
+.article-content .aff-reason-item p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: var(--ink-2);
+}
+
+.article-content .aff-reason-item p strong {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.aff-reason-note {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--rule);
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-3);
+}
+
 /* 예약 링크 */
 .booking-panel {
   margin: 64px 0 0;
@@ -1132,5 +1272,35 @@ h1, h2, h3 {
   .booking-list a {
     flex-wrap: wrap;
     gap: 10px;
+  }
+
+  /* 수익화·가독성 보강 */
+  .article-content > .post-basis {
+    padding: 12px 14px;
+    font-size: 0.92rem;
+  }
+
+  .tip-card {
+    margin: 36px 0 40px;
+    padding: 20px 18px;
+  }
+
+  .article-content .tip-list li {
+    font-size: 1rem;
+  }
+
+  .tip-cta {
+    display: block;
+    text-align: center;
+  }
+
+  .aff-reason {
+    margin-top: 48px;
+    padding: 22px 18px;
+  }
+
+  .aff-reason-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
   }
 }
