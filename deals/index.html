@@ -219,6 +219,10 @@
   .spot-biz-sha { background-image: url("spot-shanghai.webp"); }
   .spot-biz-fuk { background-image: url("spot-fukuoka.webp"); }
   .spot-biz-tpe { background-image: url("spot-taipei.webp"); }
+  @media (min-width: 700px) {
+    .spot-row.biz-row { flex-wrap: wrap; overflow-x: visible; }
+    .spot-row.biz-row .spot-card { flex: 1 1 calc(50% - 5px); min-height: 128px; }
+  }
   .spot-tag {
     align-self: flex-start;
     background: rgb(255 255 255 / .22);
@@ -594,7 +598,7 @@
       <h2 class="section-title">💺 비즈니스석 특가 4선</h2>
       <span class="section-sub">12.27 트립닷컴 실측 · 1.13~1.17</span>
     </div>
-    <div class="spot-row">
+    <div class="spot-row biz-row">
       <a class="spot-card spot-biz-tao" href="https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=tao&ddate=2027-01-13&rdate=2027-01-17&triptype=rt&class=C&quantity=1&Allianceid=11714200&SID=338331932&trip_sub1=travelpicker&trip_sub3=D22242873" target="_blank" rel="noopener">
         <span class="spot-tag">비즈니스석 · 직항 1h45</span>
         <div>
